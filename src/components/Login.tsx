@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
 
 interface User {
   username: string;
@@ -63,7 +64,13 @@ const Login: React.FC = () => {
           <h2 className="text-2xl font-bold mb-4">
             Добро пожаловать, {username}!
           </h2>
-          <p>Вы успешно вошли в систему.</p>
+          <p className="mb-6">Вы успешно вошли в систему.</p>
+          <Link
+            href="/about"
+            className="bg-blue-500 text-white px-6 py-3 rounded-md hover:bg-blue-600 inline-block"
+          >
+            О проекте
+          </Link>
         </div>
       </div>
     );
